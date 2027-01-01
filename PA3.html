@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .outer{
+    border:2px solid black;
+    padding:30px;
+    width:fit-content;
+    margin:50px auto;
+  }
+  .container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    font-family:Arial;
+  }
+  .card{
+    width:200px;
+    padding:30px 20px;
+    border:2px solid rgb(29, 1, 6);
+    border-radius:10px;
+    text-align:center;
+    background:white;
+    color:rgb(0, 0, 0);
+  }
+  .big{
+    width:240px;
+    padding:50px 20px;
+  }
+  .price{ font-size:32px; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<div class="outer">
+  <div class="container">
+    <div class="card">
+      <h2>1. Basic</h2>
+      <p class="price">Rs 0</p>
+      <p>1 Project</p>
+    </div>
+
+    <div class="card big">
+      <h2>2. Pro</h2>
+      <p class="price">Rs 499</p>
+      <p>10 Projects</p>
+      <p>Email Support</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Team</h2>
+      <p class="price">Rs 999</p>
+      <p>Unlimited Projects</p>
+      <p>Email Support</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
